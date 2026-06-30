@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="bg-grid"></div>
+<div class="glow-orb orb-1"></div>
+<div class="glow-orb orb-2"></div>
+<div class="glow-orb orb-3"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<nav class="nav" id="nav">
+  <div class="logo"><span class="dot"></span>SANJEEVAN.DEV</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+  </ul>
+  <div class="nav-burger" id="burger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<a href="#contact" class="side-contact">Contact ✦</a>
+
+<div class="hero-socials">
+  <div class="social-line"></div>
+  <a href="https://github.com/sanjeevan-dev" title="Git" target="_blank" rel="noopener" aria-label="GitHub">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.49 2.87 8.3 6.84 9.64.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.5-3.5-.68-3.72-1.31-.13-.32-.68-1.31-1.16-1.58-.4-.21-.97-.74-.01-.75.9-.01 1.55.83 1.76 1.18 1.03 1.71 2.66 1.23 3.31.93.1-.73.4-1.23.73-1.51-2.55-.29-5.21-1.28-5.21-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.52-1.47.11-3.06 0 0 .96-.3 3.16 1.18a10.9 10.9 0 015.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.73.8 1.18 1.82 1.18 3.08 0 4.4-2.67 5.38-5.22 5.66.41.36.77 1.07.77 2.16 0 1.56-.01 2.82-.01 3.21 0 .27.18.6.68.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+  </a>
+  <a href="https://www.linkedin.com/in/sanjeevan07/" title="Linked In" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3V9zm6.5 0h3.84v1.64h.05c.54-1.02 1.85-2.1 3.8-2.1 4.07 0 4.81 2.68 4.81 6.17V21h-4v-5.57c0-1.33-.02-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.94V21h-4V9z"/></svg>
+  </a>
+  <a href="https://twitter.com" title="Twitter" target="_blank" rel="noopener" aria-label="Twitter / X">
+    <svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7 8.01L22.5 21H16l-5-6.3L5.2 21H2l7.5-8.6L1.8 3H8.4l4.5 5.7L18.9 3z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/lucei.__/?__pwa=1" title="Instagram" target="_blank" rel="noopener" aria-label="Instagram">
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+  </a>
+  <div class="social-line"></div>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-top">
+    <div>
+      <div class="hero-kicker">// Hello There !! I am</i></div>
+      <h1>
+        <span class="line"><span>Sanjeevan,</span></span>
+        <span class="line"><span>product designer.</span></span>
+      </h1>
+      <p class="hero-sub">Aspiring UI/UX Designer passionate about transforming ideas into seamless digital experiences. Eager to learn, innovate, and create impactful designs. 🚀.</p>
+      <div class="hero-cta">
+        <a href="https://drive.google.com/file/d/1IUSucki9sE4YURbyCiZKEfcxVvyvu85Q/view?usp=drivesdk" target="_blank" class="btn-primary">
+          <span>Download CV</span></a>
+        <a href="#contact" class="btn-ghost">Let's talk →</a>
+      </div>
+
+      <div class="hero-socials-mobile">
+        <a href="https://github.com/sanjeevan-dev" title="Git" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.49 2.87 8.3 6.84 9.64.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.5-3.5-.68-3.72-1.31-.13-.32-.68-1.31-1.16-1.58-.4-.21-.97-.74-.01-.75.9-.01 1.55.83 1.76 1.18 1.03 1.71 2.66 1.23 3.31.93.1-.73.4-1.23.73-1.51-2.55-.29-5.21-1.28-5.21-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.52-1.47.11-3.06 0 0 .96-.3 3.16 1.18a10.9 10.9 0 015.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.73.8 1.18 1.82 1.18 3.08 0 4.4-2.67 5.38-5.22 5.66.41.36.77 1.07.77 2.16 0 1.56-.01 2.82-.01 3.21 0 .27.18.6.68.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sanjeevan07/" title="Linked in" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3V9zm6.5 0h3.84v1.64h.05c.54-1.02 1.85-2.1 3.8-2.1 4.07 0 4.81 2.68 4.81 6.17V21h-4v-5.57c0-1.33-.02-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.94V21h-4V9z"/></svg>
+        </a>
+        <a href="https://twitter.com" title="twitter" target="_blank" rel="noopener" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7 8.01L22.5 21H16l-5-6.3L5.2 21H2l7.5-8.6L1.8 3H8.4l4.5 5.7L18.9 3z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/lucei.__/?__pwa=1" title="Instagram" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hud-photo">
+      <span class="label-tag label-tl">SYS.ID // 0X4F2A</span>
+      <div class="sweep"></div>
+      <div class="ring"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="orbit-dot"><span></span></div>
+      <div class="orbit-dot od2"><span></span></div>
+      <div class="tick"></div>
+      <div class="status-dot"></div>
+      <div class="hud-frame">
+        <img src="image/photo.png" title="Sanjeevan 07" alt="Sanjeevan portrait">
+        <div class="scan-line"></div>
+        <div class="hud-corner-label" id="hudLabel">Identity verified ✓</div>
+      </div>
+      <span class="label-tag label-br">STATUS: ONLINE</span>
+    </div>
+  </div>
+
+  <div class="hero-marquee">
+    <div class="marquee-track">
+      <span>HTML&amp;CSS(BASIC)</span><span>VODEO EDITING</span><span>MS OFFICE</span><span>VS CODE</span><span>PHOTOSHOP(BASIC)</span><span>UI/UX</span><span>GIT</span><span>FIGMA</span>
+      <span>HTML&amp;CSS(BASIC)</span><span>VODEO EDITING</span><span>MS OFFICE</span><span>VS CODE</span><span>PHOTOSHOP(BASIC)</span><span>UI/UX</span><span>GIT</span><span>FIGMA</span>
+    </div>
+  </div>
+</section>
+
+
+
+<!--------------------------------About-------------------------------->
+
+
+<section id="about">
+  <div class="eyebrow">About</div>
+  <h2 class="section-title reveal">My <span class="accent-word">Story</span></h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm a <strong>UI/UX Designer</strong> My journey reflects my learning experiences, creativity, and passion for design. I focus on creating simple, intuitive, 
+        and user-friendly digital products..</p>
+    </div>
+
+    <div class="info-grid reveal-stagger">
+      <div class="info-box">
+        <div class="icon" style="color: black;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a7 7 0 0 1 7-7h2a7 7 0 0 1 7 7v1"></path>
+</svg>
+        </div>
+        <div class="info-label">Introduction</div>
+        <div class="info-value">Hey, I'm Sanjeevan.
+An aspiring UI/UX Designer passionate about creating intuitive and user-friendly digital experiences.
+I enjoy transforming ideas into visually appealing designs that solve real user problems.</div>
+      </div>
+      <div class="info-box">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5zm4 2v5c0 1 4 3 6 3s6-2 6-3v-5"/></svg></div>
+        <div class="info-label">Education</div>
+        <div class="info-value">Bachelor of Engineering in Computer Science & Engineering ( 2022 - 2026 )
+Building a strong foundation in software development, problem-solving, and emerging technologies while exploring UI/UX design and digital product development.</div>
+      </div>
+      <div class="info-box">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.3.5-.1 1.1.4 1.4L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.5.9.7 1.4.4l.5-.3c.4-.2.6-.6.5-1.1z"></path>
+</svg>
+        </div>
+        <div class="info-label">My Journey</div>
+        <div class="info-value">My UI/UX journey started with a passion for creating user-friendly digital experiences. I enjoy designing simple and visually appealing interfaces. I continuously learn and improve my skills as a UI/UX Designer.</div>
+      </div>
+      <div class="info-box">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+        </div>
+        <div class="info-label">Goal &amp; vision</div>
+        <div class="info-value">My goal is to become a skilled UI/UX Designer and create user-friendly digital experiences. 
+My vision is to design simple, engaging, and meaningful products that make technology easier and more enjoyable for everyone.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!---------------------------------Skills----------------------------->
+
+
+<section id="skills">
+  <div class="eyebrow">Skills</div>
+  <h2 class="section-title reveal">Tools I reach for daily.</h2>
+
+  <div class="skills-wrap">
+    <div class="skill-grid reveal-stagger">
+
+      <div class="skill-card" data-pct="90">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+            <path d="M142 159.8C142 106.9 184.9 64 237.8 64L402.2 64C455.1 64 498 106.9 498 159.8C498 193.3 480.8 222.8 454.8 239.9C480.8 257 498 286.5 498 
+            320C498 372.9 455.1 415.8 402.2 415.8L400.1 415.8C375.3 415.8 352.7 406.4 335.7 390.9L335.7 479.2C335.7 532.8 291.7 576 238.3 576C185.5 576 142 
+            533.2 142 480.2C142 446.7 159.2 417.2 185.2 400.1C159.2 383 142 353.5 142 320C142 286.5 159.2 257 185.2 239.9C159.2 222.8 142 193.3 142 
+            159.8zM304.3 255.6L237.8 255.6C202.2 255.6 173.4 284.4 173.4 320C173.4 355.4 202 384.2 237.4 384.4L304.3 384.4L304.3 255.6zM335.7 
+            320C335.7 355.6 364.5 384.4 400.1 384.4L402.2 384.4C437.8 384.4 466.6 355.6 466.6 320C466.6 284.4 437.8 255.6 402.2 255.6L400.1 
+            255.6C364.5 255.6 335.7 284.4 335.7 320zM237.8 415.8L237.4 415.8C202 416 173.4 444.8 173.4 480.2C173.4 515.6 202.6 544.6 238.3 
+            544.6C274.6 544.6 304.3 515.2 304.3 479.1L304.3 415.7L237.8 415.7zM237.8 95.4C202.2 95.4 173.4 124.2 173.4 159.8C173.4 195.4 
+            202.2 224.2 237.8 224.2L304.3 224.2L304.3 95.4L237.8 95.4zM335.7 
+            224.2L402.2 224.2C437.8 224.2 466.6 195.4 466.6 159.8C466.6 124.2 437.8 95.4 402.2 95.4L335.7 95.4L335.7 224.2z"/></svg>
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">Figma</div>
+      </div>
+
+      <div class="skill-card" data-pct="50">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <path d="M392.8 65.2C375.8 60.3 358.1 70.2 353.2 87.2L225.2 535.2C220.3 552.2 230.2 569.9 247.2 574.8C264.2 579.7 281.9 
+              569.8 286.8 552.8L414.8 104.8C419.7 87.8 409.8 70.1 392.8 65.2zM457.4 201.3C444.9 213.8 444.9 234.1 457.4 246.6L530.8 320L457.4 
+              393.4C444.9 405.9 444.9 426.2 457.4 438.7C469.9 451.2 490.2 451.2 502.7 438.7L598.7 342.7C611.2 330.2 611.2 309.9 598.7 297.4L502.7 
+              201.4C490.2 188.9 469.9 188.9 457.4 201.4zM182.7 201.3C170.2 188.8 149.9 188.8 137.4 201.3L41.4 297.3C28.9 309.8 28.9 330.1 41.4 342.6L137.4 
+              438.6C149.9 451.1 170.2 451.1 182.7 438.6C195.2 426.1 195.2 405.8 182.7 393.3L109.3 320L182.6 246.6C195.1 234.1 195.1 213.8 182.6 201.3z"/></svg>
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">HTML</div>
+      </div>
+
+      <div class="skill-card" data-pct="50">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+              <path d="M480 32l-64 368-223.3 80-192.7-80 19.6-94.8 82 0-8 40.6 116.4 44.4 134.1-44.4 18.8-97.1-333.4 0 16-82 333.7 0 10.5-52.7-333.4 0 16.3-82 407.4 0z"/></svg>
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">CSS</div>
+      </div>
+
+      <div class="skill-card" data-pct="75">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon"><svg viewBox="0 0 24 24" fill="#1a1a1a"><path d="M16.7 1.2L5.4 10.7 1.6 7.8 0 8.7v6.6l1.6.9 3.8-2.9 11.3 9.5 4-1.9V3.1l-4-1.9z"/></svg></div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">VS Code</div>
+      </div>
+
+      <div class="skill-card" data-pct="85">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+              <path d="M64 48l112 0 0 88c0 39.8 32.2 72 72 72l88 0 0 240c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16L48 64c0-8.8 7.2-16 16-16zM224 67.9l92.1 
+              92.1-68.1 0c-13.3 0-24-10.7-24-24l0-68.1zM64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-261.5c0-17-6.7-33.3-18.7-45.3L242.7 
+              18.7C230.7 6.7 214.5 0 197.5 0L64 0zm71.3 274.2c-3.2-12.9-16.2-20.7-29.1-17.5S85.5 273 88.7 285.8l32 128c2.5 10.2 11.4 17.5 21.9 18.1s20.1-5.7 
+              23.8-15.5l25.5-68.1 25.5 68.1c3.7 9.8 13.3 16.1 23.8 15.5s19.4-7.9 21.9-18.1l32-128c3.2-12.9-4.6-25.9-17.5-29.1s-25.9 4.6-29.1 17.5l-13.3 
+              53.2-20.9-55.8C211 262.2 202 256 192 256s-19 6.2-22.5 15.6l-20.9 55.8-13.3-53.2z"/></svg>
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">DOCX</div>
+      </div>
+
+      <div class="skill-card" data-pct="85">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+            <path d="M64 48l112 0 0 88c0 39.8 32.2 72 72 72l88 0 0 240c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16L48 64c0-8.8 7.2-16 16-16zM224 67.9l92.1 
+            92.1-68.1 0c-13.3 0-24-10.7-24-24l0-68.1zM64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-261.5c0-17-6.7-33.3-18.7-45.3L242.7 
+            18.7C230.7 6.7 214.5 0 197.5 0L64 0zm99.2 265.6c-8-10.6-23-12.8-33.6-4.8s-12.8 23-4.8 33.6L162 344 124.8 393.6c-8 10.6-5.8 25.6 
+            4.8 33.6s25.6 5.8 33.6-4.8L192 384 220.8 422.4c8 10.6 23 12.8 33.6 4.8s12.8-23 4.8-33.6L222 344 259.2 294.4c8-10.6 
+            5.8-25.6-4.8-33.6s-25.6-5.8-33.6 4.8L192 304 163.2 265.6z"/></svg>  
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">XLSX</div>
+      </div>
+
+      <div class="skill-card" data-pct="85">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+              <path d="M64 48l112 0 0 88c0 39.8 32.2 72 72 72l88 0 0 240c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16L48 64c0-8.8 7.2-16 16-16zM224 67.9l92.1 
+              92.1-68.1 0c-13.3 0-24-10.7-24-24l0-68.1zM64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-261.5c0-17-6.7-33.3-18.7-45.3L242.7 
+              18.7C230.7 6.7 214.5 0 197.5 0L64 0zm88 256c-13.3 0-24 10.7-24 24l0 128c0 13.3 10.7 24 24 24s24-10.7 24-24l0-16 28 0c37.6 0 68-30.4 
+              68-68s-30.4-68-68-68l-52 0zm52 88l-28 0 0-40 28 0c11 0 20 9 20 20s-9 20-20 20z"/></svg>
+          </div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">PPTX</div>
+      </div>
+
+      <div class="skill-card" data-pct="60">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="50"/><circle class="ring-fill" cx="60" cy="60" r="50"/></svg>
+          <div class="ring-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="17" rx="2"/><circle cx="8.5" cy="9" r="1.6" fill="#1a1a1a" stroke="none"/><path d="M21 15.5l-5.5-5.5-9 9"/></svg></div>
+        </div>
+        <div class="skill-card-pct">0%</div>
+        <div class="skill-card-name">PSD</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="skill-tags reveal-stagger">
+    <span class="tag">Git &amp; GitHub</span>
+    <span class="tag">Figma</span>
+    <span class="tag">html &amp; css</span>
+    <span class="tag">video editing</span>
+    <span class="tag">MS Office</span>
+    <span class="tag">VS Code</span>
+  </div>
+</section>
+
+
+
+
+<!-------------------------------Project----------------------------------->
+
+
+<section id="projects">
+  <div class="eyebrow">Projects</div>
+  <h2 class="section-title reveal">My Creations</h2>
+
+  <div class="project-list">
+    <a href="https://www.figma.com/proto/kfr1zqFouA2gYxCHLARgfU/bus-ticket?node-id=6-6&t=VSsEMHPnQGMrOQYw-1" target="_blank" class="project-row reveal">
+      <span class="project-index">01</span>
+      <div class="project-main">
+        <h3>Bus Ticket Booking App</h3>
+        <p>This bus booking app helps users search routes, choose seats, and book tickets easily.</p>
+      </div>
+      <div class="project-meta">
+        <div class="project-stack"><span>UI/UX Design</span><span>Wireframe</span><span>App Design</span></div>
+        <div class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+      </div>
+    </a>
+    <a href="https://www.figma.com/proto/muXdHQvZmYiCQZYrY3UIjj/Airpods?node-id=2005-2&t=bMroCKmmEBV1sZjZ-1" target="_blank" class="project-row reveal">
+      <span class="project-index">02</span>
+      <div class="project-main">
+        <h3>AirPods Web Application</h3>
+        <p>A modern AirPods landing page with a clean design and premium features.</p>
+      </div>
+      <div class="project-meta">
+        <div class="project-stack"><span>Web Design</span><span>UI/UX Design</span><span>Wireframe</span></div>
+        <div class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+      </div>
+    </a>
+    <a href="https://www.figma.com/proto/Xc2e9cZyX5sARzWWBTDM7L/New-App?node-id=0-1&t=ukcQOUCWCGyWpv2b-1" target="_blank" class="project-row reveal">
+      <span class="project-index">03</span>
+      <div class="project-main">
+        <h3>Agrifresh - Grocery</h3>
+        <p>A grocery shopping app with easy browsing, smooth ordering, and a user-friendly shopping experience.</p>
+      </div>
+      <div class="project-meta">
+        <div class="project-stack"><span>App Design</span><span>Wireframe</span><span>UI/UX Design</span></div>
+        <div class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+      </div>
+    </a>
+    <a href="https://www.figma.com/proto/xSxOHq5QHk4duY8q95viAP/apps?node-id=244-282&t=0J5dC1Cpf3bmvPy2-1" target="_blank" class="project-row reveal">
+      <span class="project-index">04</span>
+      <div class="project-main">
+        <h3>Amazon - Ecommerce</h3>
+        <p>A simple e-commerce app for easy shopping.</p>
+      </div>
+      <div class="project-meta">
+        <div class="project-stack"><span>App Design</span><span>Wireframe</span><span>UI/UX Design</span></div>
+        <div class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="eyebrow">Contact</div>
+  <h2 class="section-title reveal">Start a Conversation</h2>
+
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <h3>Have an Idea?</h3>
+      <p>I'm always open to discussing new projects, creative ideas, and exciting opportunities. 
+        Let's connect and create something meaningful together</p>
+
+      <div class="contact-detail">
+        <span class="d-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+        <span class="d-text">Sanjeevan</span>
+      </div>
+      <div class="contact-detail">
+        <span class="d-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <span class="d-text">sanjeevansanjeevan37@gmail.com</span>
+      </div>
+      <div class="contact-detail">
+        <span class="d-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.99.33 1.97.6 2.92a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.16-1.17a2 2 0 012.11-.45c.95.27 1.93.47 2.92.6A2 2 0 0122 16.92z"/></svg></span>
+        <span class="d-text">+91 9629893508</span>
+      </div>
+
+      <div class="contact-social-icons">
+        <a class="cs-ig" href="https://www.instagram.com/lucei.__/?__pwa=1" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="white" stroke="none"/></svg></a>
+        <a class="cs-li" href="https://www.linkedin.com/in/sanjeevan07/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="white"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3V9zm6.5 0h3.84v1.64h.05c.54-1.02 1.85-2.1 3.8-2.1 4.07 0 4.81 2.68 4.81 6.17V21h-4v-5.57c0-1.33-.02-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.94V21h-4V9z"/></svg></a>
+        <a class="cs-git" href="https://github.com/sanjeevan-dev" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.49 2.87 8.3 6.84 9.64.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.5-3.5-.68-3.72-1.31-.13-.32-.68-1.31-1.16-1.58-.4-.21-.97-.74-.01-.75.9-.01 1.55.83 1.76 1.18 1.03 1.71 2.66 1.23 3.31.93.1-.73.4-1.23.73-1.51-2.55-.29-5.21-1.28-5.21-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.52-1.47.11-3.06 0 0 .96-.3 3.16 1.18a10.9 10.9 0 015.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.73.8 1.18 1.82 1.18 3.08 0 4.4-2.67 5.38-5.22 5.66.41.36.77 1.07.77 2.16 0 1.56-.01 2.82-.01 3.21 0 .27.18.6.68.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg></a>
+        <a class="cs-x" href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter / X"><svg viewBox="0 0 24 24" fill="white"><path d="M18.9 3H22l-7 8.01L22.5 21H16l-5-6.3L5.2 21H2l7.5-8.6L1.8 3H8.4l4.5 5.7L18.9 3z"/></svg></a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label>Name</label>
+      <input type="text" id="cf-name" name="name" placeholder="Enter your name" required>
+      <label>Email</label>
+      <input type="email" id="cf-email" name="email" placeholder="Enter your email" required>
+      <label>Phone No</label>
+      <input type="tel" id="cf-phone" name="phone" placeholder="Enter your phone no">
+      <label>Message</label>
+      <textarea id="cf-message" name="message" placeholder="Message..." required></textarea>
+      <button type="submit" class="btn-submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg> Submit</button>
+      <p id="cf-status" style="font-family:var(--mono); font-size:12.5px; color:var(--ink-dim); margin-top:4px;"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col reveal-stagger">
+      <h4>Our Link</h4>
+      <a href="#home">Home</a><br>
+      <a href="#about">About</a><br>
+      <a href="#skills">Skills</a><br>
+      <a href="#projects">Project</a>
+    </div>
+    <div class="footer-col reveal-stagger">
+      <h4>Social Link</h4>
+      <a href="https://www.instagram.com/lucei.__/?__pwa=1" target="_blank" rel="noopener">Instagram</a><br>
+      <a href="https://www.linkedin.com/in/sanjeevan07/" target="_blank" rel="noopener">LinkedIn</a><br>
+      <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div class="footer-col reveal-stagger">
+      <h4>Contact</h4>
+      <p>+91 9629893508</p>
+      <p>sanjeevansanjeevan37@gmail.com</p>
+    </div>
+    <div class="footer-logo reveal">S</div>
+  </div>
+  <div class="footer-bottom">
+    <span>Sanjeevan <span class="accent-word">©</span> 2026 All rights reserved</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
